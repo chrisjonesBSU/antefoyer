@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+ante_errorlog.txt
 
 # C extensions
 *.so
