@@ -1,9 +1,9 @@
 import os
 import glob
-from pkg_resources import resource_filename
+from importlib.resources import files
 
 def get_ff_path():
-    return [resource_filename('antefoyer', 'xml')]
+    return [str(files('antefoyer') / 'xml')]
 
 def get_forcefield_paths():
     for dir_path in get_ff_path():
